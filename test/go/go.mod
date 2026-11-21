@@ -2,7 +2,7 @@ module github.com/nanovms/nanos/test/go
 
 go 1.26.0
 
-require github.com/nanovms/ops v0.0.0-20261115223251-669c7350cc88
+require github.com/nanovms/ops v0.0.0-20261118001622-2177c549df3f
 
 require (
 	github.com/go-errors/errors v1.5.1 // indirect
